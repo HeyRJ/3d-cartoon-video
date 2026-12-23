@@ -51,7 +51,7 @@ A long video for YouTube:
 - **Vegetables:** potato, onion, tomato, cauliflower, cabbage, radish, carrot, brinjal, chilli, lemon, garlic, pumpkin, capsicum, okra, ginger, corn, peas
 - **Fruit:** apple, mango, banana, orange, watermelon, pineapple, strawberry, coconut
 - **Food:** samosa, jalebi, laddu, gulab jamun, golgappa, paneer, idli, dosa, roti, burger, pizza, noodles, ice cream, cake, chai, milk, egg, bread, cheese, popcorn
-- **Things:** phone, TV, book, pencil, eraser, clock, bulb, coin, money, gas cylinder, battery
+- **Things:** phone, TV, book, pencil, eraser, clock, bulb, coin, money, gas cylinder, battery, robots in any colour
 - **Nature:** sun, moon, earth, cloud, water drop, fire
 - **Body:** brain, heart, stomach, lungs, liver, kidney, tooth, bone, germ
 - Plus 45 kinds of people, 50 animals and 40 places, from the kitchen to space

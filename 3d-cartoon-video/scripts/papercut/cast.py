@@ -1043,15 +1043,16 @@ ALIVE = {k: v.split() for k, v in dict(
     cauliflower="gobhi gobi phool_gobhi", cabbage="patta_gobhi band_gobhi", paneer="", golgappa="pani_puri panipuri puchka", dosa="", popcorn="", pumpkin="kaddu", capsicum="shimla_mirch pepper", okra="bhindi ladyfinger", ginger="adrak", corn="bhutta makka", peas="matar", apple="seb", mango="aam", banana="kela", orange="santra", watermelon="tarbooz tarbuj",
     pineapple="ananas", strawberry="", coconut="nariyal", samosa="", jalebi="", laddu="ladoo", gulab_jamun="gulabjamun", idli="", roti="chapati", burger="", pizza="", icecream="ice_cream", cake="", chai="tea", egg="anda", bread="",
     milk="doodh", cheese="", noodles="maggi", phone="mobile", tv="", book="kitab", pencil="", eraser="rubber", clock="ghadi", bulb="", coin="sikka", money="note", gas_cylinder="cylinder", battery="", sun="suraj", moon="chaand chand",
-    earth="dharti", cloud="badal", drop="boond water_drop", fire="aag", brain="dimaag dimag", heart="dil", stomach="pet", tooth="daant", kidney="", liver="", lungs="", bone="haddi", germ="virus bacteria keetanu").items()}
+    earth="dharti", cloud="badal", drop="boond water_drop", fire="aag", brain="dimaag dimag", heart="dil", stomach="pet", tooth="daant", kidney="", liver="", lungs="", bone="haddi", germ="virus bacteria keetanu", robot="ai bot").items()}
 _ALIVE = {n: k for k, v in ALIVE.items() for n in [k] + v}
 
 
-def talking(name, **look):
+def talking(name, scarf=None, **look):
     """A vegetable, a sweet, a thing or an organ that talks."""
     look.setdefault("kid", True)
     p = Person(**look)
     p.food = _ALIVE[name]
+    p.asked["scarf"] = scarf
     return p
 
 

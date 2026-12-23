@@ -79,7 +79,7 @@ s.camera(zoom=1.2, x=.5, y=.5, at=.4, by=1.4)
   - Vegetables: potato, onion, tomato, cauliflower, cabbage, radish, carrot, brinjal, chilli, lemon, garlic, pumpkin, capsicum, okra, ginger, corn, peas
   - Fruit: apple, mango, banana, orange, watermelon, pineapple, strawberry, coconut
   - Food: samosa, jalebi, laddu, gulab_jamun, golgappa, paneer, idli, dosa, roti, burger, pizza, noodles, icecream, cake, chai, milk, egg, bread, cheese, popcorn
-  - Things: phone, tv, book, pencil, eraser, clock, bulb, coin, money, gas_cylinder, battery
+  - Things: phone, tv, book, pencil, eraser, clock, bulb, coin, money, gas_cylinder, battery, robot (`top="orange"` is its colour: good for stories about AI)
   - Nature: sun, moon, earth, cloud, drop, fire
   - Body: brain, heart, stomach, lungs, liver, kidney, tooth, bone, germ
   - Always write `alive=True`: `s.add("mango", alive=True)`. Without it a mango or a phone is only a thing that lies there. Hindi names work (aalu, pyaaz, dimaag).
