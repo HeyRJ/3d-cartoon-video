@@ -8,6 +8,8 @@
 
 It is one small ZIP file (about 0.7 MB). **Don't open it and don't unzip it.** Just keep it as it is.
 
+▶️ **Prefer to watch?** [The whole thing step by step in one video](https://youtu.be/-LxnqQzQT2c) (Hinglish, with English subtitles).
+
 ---
 
 ## Make your first video
